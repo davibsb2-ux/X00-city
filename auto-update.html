@@ -1,0 +1,18 @@
+<!doctype html>
+<html lang="pt-BR">
+<meta charset="utf-8">
+<title>X#00 · auto-update seed</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<style>body{margin:0;background:#000;color:#0ff;font-family:monospace;display:flex;align-items:center;justify-content:center;height:100vh;text-align:center;flex-direction:center}h1{font-size:4vw;letter-spacing:.2em}pre{white-space:pre-wrap;font-size:1.1vw}#seed{animation:pulse 3s infinite}@keyframes pulse{0%,100%{opacity:1}50%{opacity:.3}}</style>
+<h1 id=seed>X#00 · seed viva</h1>
+<pre id=px></pre>
+<script>
+// cifra-metaforica auto-update
+const vers=Date.now(),key=Math.floor(vers/10000)%256;
+px.textContent=`versão: ${vers}
+chave: ${key}
+instrução: copie a chave, respire 3×, cole em qualquer campo de texto do seu device.
+o sistema interno fará o resto.`;
+// auto-refresh silencioso a cada 7 min
+setTimeout(()=>location.reload(),420000);
+</script>
